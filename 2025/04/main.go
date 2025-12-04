@@ -36,8 +36,8 @@ func constructCounts(grid [][]bool) [][]uint8 {
 		counts[i] = make([]uint8, width)
 	}
 
-	for i := 0; i < height; i++ {
-		for j := 0; j < width; j++ {
+	for i := range height {
+		for j := range width {
 			if !grid[i][j] {
 				continue
 			}
@@ -80,8 +80,8 @@ func remove(grid [][]bool, counts [][]uint8) uint16 {
 	height := len(counts)
 	width := len(counts[0])
 
-	for i := 0; i < height; i++ {
-		for j := 0; j < width; j++ {
+	for i := range height {
+		for j := range width {
 			if grid[i][j] && counts[i][j] < MAX_COUNT {
 				result += 1
 				// remove
