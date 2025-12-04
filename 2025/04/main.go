@@ -87,8 +87,6 @@ func remove(grid [][]bool, counts [][]uint8) uint16 {
 				// remove
 				grid[i][j] = false
 			}
-			// reset
-			counts[i][j] = 0
 		}
 	}
 
