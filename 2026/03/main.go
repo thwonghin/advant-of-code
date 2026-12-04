@@ -29,8 +29,8 @@ func countSquares(maps [][]rune) int {
 	length_x := len(maps[0])
 	length_y := len(maps)
 
-	for i := range maps {
-		for j := range maps {
+	for i := range length_x {
+		for j := range length_y {
 			if maps[i][j] != TREE {
 				continue
 			}
